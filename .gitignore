@@ -26,4 +26,4 @@ htmlcov/
 .coverage
 .coverage.*
 .cache
-nosetests.xml
+nosetests.xml.env
