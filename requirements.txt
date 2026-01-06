@@ -1,0 +1,10 @@
+
+fastapi
+uvicorn
+crewai
+openai
+pydantic
+python-dotenv
+requests
+tavily-python
+langchain-community
