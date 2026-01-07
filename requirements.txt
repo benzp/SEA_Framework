@@ -8,3 +8,4 @@ python-dotenv
 requests
 tavily-python
 langchain-community
+python-docx

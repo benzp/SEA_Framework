@@ -48,14 +48,21 @@ EXECUTION_PLAN_REGISTRY = {
     "workflow_id": "JOB_DISCOVERY_AND_MATCHING",
     "stages": [
         {
-            "stage_id": "job_collection",
+            "stage_id": "job_collection_and_matching",
             "stage_type": "execution",
             "tasks": [
                 {"task_id": "JobDiscoveryTask", "agent_id": "JobDiscoveryAgent"},
-                {"task_id": "JobMatchingTask", "agent_id": "JobMatchingAgent"},
-                {"task_id": "JobListFormattingTask", "agent_id": "JobListFormattingAgent"}
+                {"task_id": "JobMatchingTask", "agent_id": "JobMatchingAgent"}
             ],
             "output_key": "matched_jobs"
+        },
+        {
+            "stage_id": "job_formatting",
+            "stage_type": "execution",
+            "tasks": [
+                {"task_id": "JobListFormattingTask", "agent_id": "JobListFormattingAgent"}
+            ],
+            "output_key": "formatted_output"
         }
     ]
 }

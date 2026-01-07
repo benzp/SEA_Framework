@@ -27,3 +27,4 @@ htmlcov/
 .coverage.*
 .cache
 nosetests.xml.env
+generated_documents/
